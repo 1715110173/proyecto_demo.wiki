@@ -1,3 +1,0 @@
-#Introducción
-
-Introducción al tema
